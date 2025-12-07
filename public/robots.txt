@@ -1,0 +1,11 @@
+# robots.txt for paperjumpsuit.com
+User-agent: *
+Allow: /
+
+# Disallow admin/api routes
+Disallow: /api/
+Disallow: /success
+Disallow: /canceled
+
+# Sitemap
+Sitemap: https://paperjumpsuit.com/sitemap.xml
